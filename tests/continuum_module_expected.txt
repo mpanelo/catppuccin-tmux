@@ -1,0 +1,1 @@
+E:@catppuccin_status_continuum #[fg=#f5c2e7]#[fg=#11111b,bg=#f5c2e7] #[fg=#cdd6f4,bg=#313244] #{continuum_status}#[fg=#313244]
